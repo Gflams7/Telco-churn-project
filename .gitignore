@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data — never push to GitHub
+data/raw/*
+!data/raw/.gitkeep
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# OS
+.DS_Store
+
+# Environment variables
+.env

@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────
+# Customer Churn Prediction — Python Dependencies
+# ─────────────────────────────────────────────────────────────
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# To create this file yourself from an existing environment:
+#   pip freeze > requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Core data manipulation
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualisation
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Machine learning
+scikit-learn>=1.2.0
+
+# Model persistence (saving/loading .pkl files)
+joblib>=1.2.0
+
+# Jupyter notebook environment
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.0.0
